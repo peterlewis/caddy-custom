@@ -9,7 +9,7 @@ FROM --platform=$BUILDPLATFORM caddy:2.11.9-builder@sha256:cda07fe9d82728c7ac44d
 # renovate: datasource=go depName=github.com/lucaslorentz/caddy-docker-proxy/v2
 ARG CADDY_DOCKER_PROXY_VERSION=v2.13.1
 # renovate: datasource=go depName=github.com/greenpau/caddy-security
-ARG CADDY_SECURITY_VERSION=v1.1.64
+ARG CADDY_SECURITY_VERSION=v1.7.0
 # renovate: datasource=go depName=github.com/caddy-dns/cloudflare
 ARG CADDY_DNS_CLOUDFLARE_VERSION=v0.2.4
 # renovate: datasource=go depName=github.com/mholt/caddy-l4
